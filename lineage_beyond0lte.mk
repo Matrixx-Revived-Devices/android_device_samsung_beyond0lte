@@ -31,18 +31,15 @@ TARGET_SCREEN_HEIGHT := 2280
 TARGET_SCREEN_WIDTH := 1080
 
 ## Inherit some common Lineage stuff
-$(call inherit-product, vendor/infinity/config/common_full_phone.mk)
+$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
-# Infinity
-INFINITY_BUILD_TYPE := OFFICIAL
-INFINITY_MAINTAINER := FrEeRuNnEr4EvEr
-TARGET_BUILD_VIMUSIC := true
-TARGET_SUPPORTS_QUICK_TAP := true
-WITH_GAPPS := true
-TARGET_HAS_UDFPS := true
+# Lightning
+LIGHTNING_BUILD_TYPE := OFFICIAL
+LIGHTNINGOS_MAINTAINER := MODEDGES
+WITH_GMS := true
 
 ## Device identifier, this must come after all inclusions
-PRODUCT_NAME := infinity_beyond0lte
+PRODUCT_NAME := lineage_beyond0lte
 PRODUCT_DEVICE := beyond0lte
 PRODUCT_BRAND := samsung
 PRODUCT_MODEL := SM-G970F
